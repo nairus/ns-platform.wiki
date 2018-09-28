@@ -2,4 +2,4 @@
 
 # Table of content
 * [How to generate Code coverage](code-coverage)
-* How to generate Documentation(phpdocumentor)
+* [How to generate Documentation](phpdocumentor)
